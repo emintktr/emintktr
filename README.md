@@ -14,7 +14,7 @@
 ## 👨‍💻 About Me
 
 ```dart
-class MobileDeveloper {
+class emintktr {
   final String name = "Emin";
   final String primaryFocus = "Flutter & Dart Mobile Development";
 
