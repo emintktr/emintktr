@@ -1,16 +1,33 @@
-## Hi there 👋
+<!-- HEADER -->
+<h1 align="center">Hi 👋, I'm Emin</h1>
+<h3 align="center">Flutter & Dart Mobile App Developer</h3>
 
-<!--
-**emintktr/emintktr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Mobile%20Apps-000000?style=flat"/>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+```dart
+class MobileDeveloper {
+  final String name = "Emin";
+  final String primaryFocus = "Flutter & Dart Mobile Development";
+
+  final List<String> strengths = [
+    "Clean UI Architecture",
+    "Scalable App Structure",
+    "Firebase-based Backends",
+    "User-focused Design"
+  ];
+
+  final List<String> sideInterests = [
+    "Game Server Development",
+    "Backend Logic",
+    "System Design"
+  ];
+}
